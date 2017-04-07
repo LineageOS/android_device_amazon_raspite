@@ -17,7 +17,8 @@ TARGET_SCREEN_WIDTH := 800
 PRODUCT_PACKAGES += \
     FrameworksResOverlayRaspite \
     SettingsProviderOverlayRaspite \
-    SystemUIOverlayRaspite
+    SystemUIOverlayRaspite \
+    WifiOverlayRaspite
 
 # Power
 PRODUCT_COPY_FILES += \
